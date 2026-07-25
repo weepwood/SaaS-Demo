@@ -36,8 +36,6 @@ npm run preview
 - 明暗主题切换
 - 响应式布局
 
-## 无构建预览
-
-直接打开 [`standalone.html`](./standalone.html) 可以查看静态版本，不依赖 npm 安装。
+当前版本是前端界面演示，筛选、排序、导出等按钮尚未接入真实业务逻辑。
 
 完整设计提取说明见 [`DESIGN_SYSTEM.md`](./DESIGN_SYSTEM.md)。
